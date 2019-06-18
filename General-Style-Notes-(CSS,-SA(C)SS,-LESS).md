@@ -90,7 +90,7 @@ Also for HD+ and bigger view width need to use block **wrapper** for website con
 **Example:**
 ```CSS
 .wrapper {
-  max-width: 2000px; /* Or 2000/20 = 100rem */
+  max-width: 2000px; /* Or 2000/25 = 80rem */
   margin: 0 auto;
 }
 ```
