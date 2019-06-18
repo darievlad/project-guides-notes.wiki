@@ -50,7 +50,7 @@ Design of website by default created for HD (`1280x720`) screen resolution, so t
 
 **Why targeting on value *20px* but not *16px*?**
 
-Indeed, in most cases the default value of root `font-size` in the browser is `16px`, but using this value is not very convenient (for calculation), since for`width`/`length`/`margins`, etc. also used **rem** units.
+Indeed, in most cases the default value of root `font-size` in the browser is `16px`, but using this value is not very convenient (for calculation), since for `width`/`length`/`margins`, etc. also used **rem** units.
 
 **For example we have block in design `.wrapper` with width `250px`:**
 ```CSS
